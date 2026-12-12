@@ -239,3 +239,7 @@ Removes the launchd service, CC plugin, HTTP hooks from `~/.claude/settings.json
 - [Ghostty](https://ghostty.org) terminal (for tab correlation and Enter-to-focus)
 - Claude Code with hooks support
 - `gh` CLI (for PR tracking)
+
+## Disclaimer
+
+This is an **unofficial**, community-maintained terminal dashboard for Claude Code. It is **not affiliated with, endorsed by, or sponsored by Anthropic**.
